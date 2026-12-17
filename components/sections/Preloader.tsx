@@ -15,9 +15,19 @@ export function Preloader() {
       return;
     }
 
+    try {
+      if (window.sessionStorage.getItem("portfolio_loaded")) {
+        setVisible(false);
+        return;
+      }
+      window.sessionStorage.setItem("portfolio_loaded", "1");
+    } catch {
+      // Ignore storage access restrictions
+    }
+
     const timer = window.setTimeout(() => {
       setVisible(false);
-    }, 1350);
+    }, 420);
 
     return () => window.clearTimeout(timer);
   }, [reducedMotion]);
@@ -29,7 +39,7 @@ export function Preloader() {
           key="preloader"
           initial={{ opacity: 1 }}
           exit={{ opacity: 0, y: -24 }}
-          transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
           className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#050505]"
           aria-hidden="true"
         >
@@ -58,8 +68,8 @@ export function Preloader() {
               <motion.div
                 initial={{ x: "-100%" }}
                 animate={{ x: "0%" }}
-                transition={{ duration: 1.05, ease: [0.22, 1, 0.36, 1] }}
-                className="h-full w-full bg-gradient-to-r from-violet-500 to-cyan-400"
+                transition={{ duration: 0.38, ease: [0.22, 1, 0.36, 1] }}
+                className="h-full w-full bg-gradient-to-r from-[#e2b96f] to-[#f5deb3]"
               />
             </div>
           </motion.div>

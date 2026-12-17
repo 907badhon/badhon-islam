@@ -46,12 +46,13 @@ export function HeroCanvas() {
     let height = (canvas.height = window.innerHeight);
 
     const buildTokens = (): LaneToken[] => {
-      const laneWidth = 96;
-      const lanes = Math.max(8, Math.floor(width / laneWidth));
+      const isMobile = width < 768;
+      const laneWidth = isMobile ? 115 : 96;
+      const lanes = Math.max(isMobile ? 4 : 8, Math.floor(width / laneWidth));
+      const itemsPerLane = isMobile ? 1 : 2;
       const result: LaneToken[] = [];
 
       for (let lane = 0; lane < lanes; lane++) {
-        const itemsPerLane = 2;
         for (let k = 0; k < itemsPerLane; k++) {
           const depth = (lane + k) % 2 === 0 ? 1 : 0.65;
           result.push({
@@ -92,7 +93,23 @@ export function HeroCanvas() {
     window.addEventListener("mousemove", onMouseMove, { passive: true });
     window.addEventListener("mouseleave", onMouseLeave);
 
-    const render = () => {
+    const fontLarge = '500 13px "JetBrains Mono", ui-monospace, monospace';
+    const fontSmall = '500 11px "JetBrains Mono", ui-monospace, monospace';
+    let lastFontSize = 0;
+    let lastFrameTime = 0;
+
+    const render = (now = 0) => {
+      if (document.hidden) {
+        rafId = requestAnimationFrame(render);
+        return;
+      }
+
+      if (width < 768 && now - lastFrameTime < 32) {
+        rafId = requestAnimationFrame(render);
+        return;
+      }
+      lastFrameTime = now;
+
       ctx.clearRect(0, 0, width, height);
 
       for (const item of items) {
@@ -110,8 +127,9 @@ export function HeroCanvas() {
         if (mouse.active && !reducedMotion) {
           const dx = item.x - mouse.x;
           const dy = item.y - mouse.y;
-          const dist = Math.hypot(dx, dy);
-          if (dist < 200) {
+          const distSq = dx * dx + dy * dy;
+          if (distSq < 40000) {
+            const dist = Math.sqrt(distSq);
             const boost = 1 - dist / 200;
             alpha = item.baseAlpha + boost * 0.34;
             isGold = boost > 0.2;
@@ -119,7 +137,10 @@ export function HeroCanvas() {
           }
         }
 
-        ctx.font = `500 ${item.size}px "JetBrains Mono", ui-monospace, monospace`;
+        if (lastFontSize !== item.size) {
+          ctx.font = item.size === 13 ? fontLarge : fontSmall;
+          lastFontSize = item.size;
+        }
         ctx.fillStyle = isGold
           ? `rgba(226, 185, 111, ${alpha.toFixed(3)})`
           : `rgba(255, 255, 255, ${alpha.toFixed(3)})`;

@@ -25,7 +25,10 @@ export function ConstellationBackground() {
     let width = (canvas.width = window.innerWidth);
     let height = (canvas.height = window.innerHeight);
 
-    const nodeCount = Math.min(58, Math.max(28, Math.floor((width * height) / 26000)));
+    const isMobile = width < 768;
+    const nodeCount = isMobile
+      ? 18
+      : Math.min(44, Math.max(24, Math.floor((width * height) / 30000)));
     const nodes: NodePoint[] = Array.from({ length: nodeCount }, (_, idx) => ({
       x: Math.random() * width,
       y: Math.random() * height,
@@ -70,9 +73,23 @@ export function ConstellationBackground() {
     window.addEventListener("scroll", onScroll, { passive: true });
 
     const maxLinkDist = 135;
+    const maxLinkDistSq = maxLinkDist * maxLinkDist;
     const mouseLinkDist = 165;
+    const mouseLinkDistSq = mouseLinkDist * mouseLinkDist;
+    let lastFrameTime = 0;
 
-    const render = () => {
+    const render = (now = 0) => {
+      if (document.hidden) {
+        rafId = requestAnimationFrame(render);
+        return;
+      }
+
+      if (width < 768 && now - lastFrameTime < 32) {
+        rafId = requestAnimationFrame(render);
+        return;
+      }
+      lastFrameTime = now;
+
       ctx.clearRect(0, 0, width, height);
 
       for (let i = 0; i < nodes.length; i++) {
@@ -91,9 +108,10 @@ export function ConstellationBackground() {
           const b = nodes[j];
           const dx = a.x - b.x;
           const dy = a.y - b.y;
-          const dist = Math.hypot(dx, dy);
+          const distSq = dx * dx + dy * dy;
 
-          if (dist < maxLinkDist) {
+          if (distSq < maxLinkDistSq) {
+            const dist = Math.sqrt(distSq);
             const alpha = (1 - dist / maxLinkDist) * 0.11;
             ctx.beginPath();
             ctx.strokeStyle =
@@ -111,9 +129,10 @@ export function ConstellationBackground() {
         if (mouse.active && !reducedMotion) {
           const mdx = a.x - mouse.x;
           const mdy = a.y - mouse.y;
-          const mdist = Math.hypot(mdx, mdy);
+          const mdistSq = mdx * mdx + mdy * mdy;
 
-          if (mdist < mouseLinkDist) {
+          if (mdistSq < mouseLinkDistSq) {
+            const mdist = Math.sqrt(mdistSq);
             const mAlpha = (1 - mdist / mouseLinkDist) * 0.28;
             ctx.beginPath();
             ctx.strokeStyle = `rgba(226, 185, 111, ${mAlpha.toFixed(3)})`;
