@@ -7,6 +7,7 @@ import { cn } from "@/lib/cn";
 import { profile } from "@/data/profile";
 import { useActiveSection } from "@/hooks/useActiveSection";
 import { MagneticButton } from "@/components/ui/MagneticButton";
+import { BrandMark } from "@/components/ui/BrandMark";
 
 const navLinks = [
   { id: "about", label: "About" },
@@ -65,8 +66,9 @@ export function Navbar() {
             }}
             className="group flex items-center gap-2.5 focus-visible:rounded-lg"
           >
-            <span className="relative flex h-9 w-9 items-center justify-center rounded-xl border border-[#e2b96f]/30 bg-[#e2b96f]/[0.08] font-display text-sm font-bold text-[#e2b96f] transition-transform duration-300 group-hover:scale-105">
-              {profile.monogram}
+            <BrandMark className="h-9 w-9 transition-transform duration-300 group-hover:scale-105" />
+            <span className="font-display text-sm font-semibold tracking-tight text-white sm:hidden">
+              Badhon<span className="text-[#e2b96f]">.dev</span>
             </span>
             <span className="hidden font-display text-sm font-semibold tracking-tight text-white sm:inline-block">
               {profile.shortName}
