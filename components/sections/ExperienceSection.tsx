@@ -57,7 +57,7 @@ export function ExperienceSection() {
     <section
       ref={sectionRef}
       id="experience"
-      className="relative py-14 sm:py-20"
+      className="relative py-10 sm:py-16 lg:py-20"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading
@@ -82,7 +82,7 @@ export function ExperienceSection() {
             aria-hidden="true"
           />
 
-          <div className="space-y-10">
+          <div className="space-y-6 sm:space-y-10">
             {experiences.map((exp, idx) => (
               <article key={exp.id} className="exp-card relative">
                 {/* Timeline node centered on track */}

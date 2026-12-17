@@ -15,7 +15,7 @@ const iconMap: Record<ServiceItem["icon"], React.ComponentType<{ className?: str
 
 export function ServicesSection() {
   return (
-    <section id="services" className="relative py-14 sm:py-20">
+    <section id="services" className="relative py-10 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading
           index="05"

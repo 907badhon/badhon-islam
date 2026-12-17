@@ -62,7 +62,7 @@ export function HeroSection() {
   return (
     <section
       id="hero"
-      className="relative flex items-start justify-center overflow-hidden pt-20 pb-8 sm:pt-24 sm:pb-12 lg:min-h-[100svh] lg:items-center lg:pt-28 lg:pb-20"
+      className="relative flex items-start justify-center overflow-hidden pt-[104px] pb-10 sm:pt-28 sm:pb-14 lg:min-h-[100svh] lg:items-center lg:pt-28 lg:pb-20"
     >
       <div className="relative z-10 mx-auto w-full max-w-6xl px-4 sm:px-6">
         <div className="grid items-center gap-7 lg:grid-cols-12 lg:gap-12">
@@ -73,13 +73,13 @@ export function HeroSection() {
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.1 }}
-              className="mb-4 inline-flex max-w-full items-center gap-2.5 rounded-full border border-white/12 bg-white/[0.03] px-3.5 py-1.5 backdrop-blur-md sm:mb-7 sm:px-4"
+              className="mb-4 inline-flex max-w-full items-center gap-2 rounded-2xl border border-white/12 bg-white/[0.03] px-3 py-1.5 backdrop-blur-md sm:mb-7 sm:gap-2.5 sm:rounded-full sm:px-4"
             >
-              <span className="relative flex h-2.5 w-2.5 shrink-0">
+              <span className="relative flex h-2 w-2 shrink-0 sm:h-2.5 sm:w-2.5">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#e2b96f] opacity-70" />
-                <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-[#e2b96f]" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-[#e2b96f] sm:h-2.5 sm:w-2.5" />
               </span>
-              <span className="font-mono text-[11px] leading-snug text-zinc-300 sm:text-xs">
+              <span className="font-mono text-[10.5px] leading-snug text-zinc-300 sm:text-xs">
                 {profile.availability} · {profile.location}
               </span>
             </motion.div>

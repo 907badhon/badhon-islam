@@ -53,7 +53,7 @@ export function ProjectsSection() {
   }, [activeProject]);
 
   return (
-    <section id="projects" className="relative scroll-mt-16 py-14 sm:py-20">
+    <section id="projects" className="relative scroll-mt-16 py-10 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="mb-9 flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <SectionHeading
@@ -105,7 +105,7 @@ export function ProjectsSection() {
               viewport={{ once: true, margin: "-60px" }}
               transition={{ duration: 0.5, delay: idx * 0.06 }}
             >
-              <TiltCard className="glass-card group overflow-hidden rounded-3xl transition-colors hover:border-[#e2b96f]/35">
+              <TiltCard className="glass-card group overflow-hidden rounded-2xl transition-colors hover:border-[#e2b96f]/35 sm:rounded-3xl">
                 <div className="grid items-stretch md:grid-cols-12">
                   {/* Left 5 cols: 3D Thumbnail Stage */}
                   <div
@@ -133,7 +133,7 @@ export function ProjectsSection() {
                         <span className="rounded-full border border-white/15 bg-[#050505]/85 px-2.5 py-0.5 font-mono text-[10px] text-[#e2b96f] backdrop-blur-md">
                           {project.category}
                         </span>
-                        <span className="rounded-full border border-white/15 bg-[#050505]/85 px-2.5 py-0.5 font-mono text-[10px] text-zinc-200 opacity-0 backdrop-blur-md transition-opacity duration-300 group-hover:opacity-100">
+                        <span className="rounded-full border border-white/15 bg-[#050505]/85 px-2.5 py-0.5 font-mono text-[10px] text-zinc-200 opacity-90 backdrop-blur-md transition-opacity duration-300 md:opacity-0 md:group-hover:opacity-100">
                           Inspect ↗
                         </span>
                       </div>

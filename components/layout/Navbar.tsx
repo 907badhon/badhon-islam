@@ -103,24 +103,24 @@ export function Navbar() {
           </ul>
 
           {/* Right CTAs */}
-          <div className="flex items-center gap-2.5">
+          <div className="flex items-center gap-2 sm:gap-2.5">
             <button
               type="button"
               onClick={() => window.dispatchEvent(new CustomEvent("open-command-palette"))}
               aria-label="Open quick command palette"
-              className="hidden items-center gap-1.5 rounded-full border border-white/12 bg-white/[0.03] px-3 py-1.5 font-mono text-[11px] text-zinc-400 transition-colors hover:border-white/30 hover:text-white lg:inline-flex"
+              className="inline-flex h-8 w-8 items-center justify-center rounded-xl border border-white/12 bg-white/[0.03] font-mono text-[11px] text-zinc-400 transition-colors hover:border-white/30 hover:text-white lg:h-auto lg:w-auto lg:gap-1.5 lg:rounded-full lg:px-3 lg:py-1.5"
             >
-              <Command className="h-3 w-3" />
-              <span>K</span>
+              <Command className="h-3.5 w-3.5 lg:h-3 lg:w-3" />
+              <span className="hidden lg:inline">K</span>
             </button>
 
             <MagneticButton
               href="#contact"
               onClick={() => handleLinkClick("contact")}
-              className="btn-premium group hidden items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold sm:inline-flex"
+              className="btn-premium group inline-flex items-center gap-1 rounded-full px-3 py-1.5 text-[11px] font-semibold sm:gap-1.5 sm:px-4 sm:py-2 sm:text-xs"
             >
               <span>Hire me</span>
-              <ArrowUpRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              <ArrowUpRight className="h-3 w-3 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 sm:h-3.5 sm:w-3.5" />
             </MagneticButton>
 
             <button
@@ -128,7 +128,7 @@ export function Navbar() {
               aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
               aria-expanded={mobileOpen}
               onClick={() => setMobileOpen((prev) => !prev)}
-              className="inline-flex h-9 w-9 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] text-zinc-200 md:hidden"
+              className="inline-flex h-8 w-8 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] text-zinc-200 sm:h-9 sm:w-9 md:hidden"
             >
               {mobileOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
             </button>
