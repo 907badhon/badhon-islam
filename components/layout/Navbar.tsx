@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, ArrowUpRight, Command } from "lucide-react";
 import { cn } from "@/lib/cn";
@@ -65,16 +64,10 @@ export function Navbar() {
               e.preventDefault();
               handleLinkClick("hero");
             }}
-            className="group flex items-center focus-visible:rounded-full"
+            className="group flex items-center focus-visible:rounded-lg"
           >
-            <span className="relative flex h-9 w-9 shrink-0 overflow-hidden rounded-full border border-[#e2b96f]/50 bg-[#0B0B0F] ring-2 ring-[#e2b96f]/15 transition-transform duration-300 group-hover:scale-105">
-              <Image
-                src={profile.avatarUrl}
-                alt={profile.shortName}
-                fill
-                sizes="36px"
-                className="object-cover object-top"
-              />
+            <span className="relative flex h-9 w-9 items-center justify-center rounded-xl border border-[#e2b96f]/30 bg-[#e2b96f]/[0.08] font-display text-sm font-bold text-[#e2b96f] transition-transform duration-300 group-hover:scale-105">
+              {profile.monogram}
             </span>
           </a>
 
