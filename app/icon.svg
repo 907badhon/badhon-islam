@@ -1,19 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
   <defs>
-    <linearGradient id="goldGrad" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+    <linearGradient id="goldGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#f5deb3" />
       <stop offset="50%" stop-color="#e2b96f" />
       <stop offset="100%" stop-color="#b08439" />
     </linearGradient>
   </defs>
   <rect width="64" height="64" rx="16" fill="#09090C" />
-  <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#goldGrad)" stroke-opacity="0.65" stroke-width="2.5" />
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#goldGrad)" stroke-opacity="0.6" stroke-width="2.5" />
   <path
-    d="M21 18V46M21 18H34.5C39.2 18 42.5 20.8 42.5 24.8C42.5 28.8 39.2 31.5 34.5 31.5H21M21 31.5H36C41.2 31.5 44.5 34.6 44.5 38.8C44.5 43 41.2 46 36 46H21"
-    stroke="url(#goldGrad)"
-    stroke-width="4.8"
+    d="M16 24.5L9.5 32L16 39.5"
+    stroke="#e2b96f"
+    stroke-opacity="0.9"
+    stroke-width="3.6"
     stroke-linecap="round"
     stroke-linejoin="round"
   />
-  <circle cx="48" cy="17" r="3" fill="#e2b96f" />
+  <path
+    d="M22 21V43M22 21H30.5C33.8 21 35.8 23 35.8 26.2C35.8 29.2 33.8 31.5 30.5 31.5H22M22 31.5H31.5C35 31.5 37 33.8 37 37.2C37 40.6 35 43 31.5 43H22"
+    stroke="url(#goldGrad)"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M44.5 22L39.5 42"
+    stroke="#f5deb3"
+    stroke-opacity="0.8"
+    stroke-width="3.3"
+    stroke-linecap="round"
+  />
+  <path
+    d="M48.5 24.5L55 32L48.5 39.5"
+    stroke="#e2b96f"
+    stroke-opacity="0.9"
+    stroke-width="3.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
 </svg>
