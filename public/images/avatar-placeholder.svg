@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#12101C" />
+      <stop offset="100%" stop-color="#090B10" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="70%" cy="75%" r="45%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent" x1="160" y1="180" x2="440" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#bg)" />
+  <rect width="600" height="720" fill="url(#glow1)" />
+  <rect width="600" height="720" fill="url(#glow2)" />
+  <g opacity="0.14" stroke="#ffffff" stroke-width="1">
+    <path d="M0 120H600M0 240H600M0 360H600M0 480H600M0 600H600" />
+    <path d="M120 0V720M240 0V720M360 0V720M480 0V720" />
+  </g>
+  <circle cx="300" cy="270" r="108" fill="#0F0F16" stroke="url(#accent)" stroke-width="3" />
+  <circle cx="300" cy="248" r="40" fill="url(#accent)" opacity="0.85" />
+  <path d="M220 352C220 310 256 292 300 292C344 292 380 310 380 352" fill="url(#accent)" opacity="0.7" />
+  <rect x="96" y="456" width="408" height="148" rx="20" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.12)" />
+  <text x="300" y="514" text-anchor="middle" fill="#F4F4F7" font-family="system-ui, sans-serif" font-size="28" font-weight="700">MD. BADHON ISLAM</text>
+  <text x="300" y="548" text-anchor="middle" fill="#22D3EE" font-family="monospace" font-size="15" letter-spacing="2">NEXT.JS · REACT · SECURITY</text>
+  <text x="300" y="578" text-anchor="middle" fill="#9CA3AF" font-family="monospace" font-size="12">Replace with /public/images/avatar.jpg</text>
+</svg>

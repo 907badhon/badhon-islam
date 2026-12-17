@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="p3bg" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B12" />
+      <stop offset="100%" stop-color="#0A141E" />
+    </linearGradient>
+    <linearGradient id="p3ac" x1="420" y1="180" x2="780" y2="570" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#p3bg)" />
+  <path d="M600 155L790 230V385C790 495 706 575 600 612C494 575 410 495 410 385V230L600 155Z" fill="rgba(34,211,238,0.07)" stroke="url(#p3ac)" stroke-width="4" />
+  <path d="M540 378L582 420L668 332" stroke="#22D3EE" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="600" y="675" text-anchor="middle" fill="#D4D4D8" font-family="monospace" font-size="20" letter-spacing="4">SENTINEL LINK GUARD // PHISHING &amp; 2FA</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="p4bg" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#110C1A" />
+      <stop offset="100%" stop-color="#07070A" />
+    </linearGradient>
+    <linearGradient id="p4ac" x1="160" y1="140" x2="1040" y2="610" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#p4bg)" />
+  <rect x="140" y="130" width="920" height="490" rx="22" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.12)" stroke-width="2" />
+  <rect x="190" y="190" width="380" height="36" rx="8" fill="url(#p4ac)" opacity="0.85" />
+  <rect x="190" y="250" width="280" height="18" rx="6" fill="rgba(255,255,255,0.14)" />
+  <rect x="190" y="284" width="340" height="18" rx="6" fill="rgba(255,255,255,0.09)" />
+  <rect x="190" y="360" width="250" height="200" rx="14" fill="rgba(124,58,237,0.14)" stroke="rgba(124,58,237,0.4)" />
+  <rect x="470" y="360" width="250" height="200" rx="14" fill="rgba(34,211,238,0.1)" stroke="rgba(34,211,238,0.35)" />
+  <rect x="750" y="190" width="250" height="370" rx="14" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)" />
+</svg>

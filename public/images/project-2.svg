@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="p2bg" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090910" />
+      <stop offset="100%" stop-color="#110B1F" />
+    </linearGradient>
+    <linearGradient id="p2ac" x1="300" y1="180" x2="900" y2="570" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#p2bg)" />
+  <circle cx="600" cy="375" r="240" fill="url(#p2ac)" opacity="0.14" />
+  <circle cx="600" cy="375" r="170" stroke="url(#p2ac)" stroke-width="2" stroke-dasharray="10 10" opacity="0.6" />
+  <circle cx="600" cy="375" r="110" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.16)" stroke-width="2" />
+  <rect x="130" y="130" width="320" height="90" rx="18" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)" />
+  <text x="166" y="172" fill="#F4F4F7" font-family="system-ui, sans-serif" font-size="22" font-weight="700">PULSE AUDIO</text>
+  <text x="166" y="200" fill="#22D3EE" font-family="monospace" font-size="14">LIGHTHOUSE 99 · EDGE</text>
+  <rect x="750" y="530" width="320" height="90" rx="18" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)" />
+  <text x="786" y="572" fill="#F4F4F7" font-family="system-ui, sans-serif" font-size="22" font-weight="700">INSTANT CART</text>
+  <text x="786" y="600" fill="#A78BFA" font-family="monospace" font-size="14">FIREBASE FIRESTORE</text>
+</svg>

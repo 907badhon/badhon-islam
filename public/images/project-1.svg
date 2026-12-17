@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="p1bg" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D0B18" />
+      <stop offset="100%" stop-color="#070A10" />
+    </linearGradient>
+    <linearGradient id="p1ac" x1="200" y1="120" x2="980" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#p1bg)" />
+  <circle cx="940" cy="170" r="240" fill="#7C3AED" opacity="0.18" />
+  <circle cx="260" cy="600" r="220" fill="#22D3EE" opacity="0.14" />
+  <rect x="90" y="85" width="1020" height="580" rx="24" fill="#0D0E14" stroke="rgba(255,255,255,0.12)" stroke-width="2" />
+  <rect x="90" y="85" width="1020" height="56" rx="24" fill="rgba(255,255,255,0.03)" />
+  <circle cx="136" cy="113" r="7" fill="#EF4444" opacity="0.7" />
+  <circle cx="160" cy="113" r="7" fill="#F59E0B" opacity="0.7" />
+  <circle cx="184" cy="113" r="7" fill="#10B981" opacity="0.7" />
+  <rect x="132" y="176" width="260" height="442" rx="16" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.07)" />
+  <rect x="158" y="210" width="150" height="16" rx="8" fill="url(#p1ac)" />
+  <rect x="158" y="256" width="208" height="36" rx="10" fill="rgba(124,58,237,0.22)" />
+  <rect x="158" y="310" width="180" height="24" rx="8" fill="rgba(255,255,255,0.06)" />
+  <rect x="158" y="352" width="194" height="24" rx="8" fill="rgba(255,255,255,0.06)" />
+  <rect x="420" y="176" width="648" height="200" rx="16" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.07)" />
+  <path d="M458 330L540 278L624 302L718 228L824 256L920 198L1028 222" stroke="url(#p1ac)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="420" y="404" width="310" height="214" rx="16" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.07)" />
+  <rect x="758" y="404" width="310" height="214" rx="16" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.07)" />
+  <text x="454" y="468" fill="#F4F4F7" font-family="system-ui, sans-serif" font-size="28" font-weight="700">99.98% Uptime</text>
+  <text x="792" y="468" fill="#22D3EE" font-family="system-ui, sans-serif" font-size="28" font-weight="700">RLS Active</text>
+</svg>
