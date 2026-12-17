@@ -1,13 +1,13 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, ArrowUpRight, Command } from "lucide-react";
 import { cn } from "@/lib/cn";
 import { profile } from "@/data/profile";
 import { useActiveSection } from "@/hooks/useActiveSection";
 import { MagneticButton } from "@/components/ui/MagneticButton";
-import { BrandMark } from "@/components/ui/BrandMark";
 
 const navLinks = [
   { id: "about", label: "About" },
@@ -66,7 +66,15 @@ export function Navbar() {
             }}
             className="group flex items-center gap-2.5 focus-visible:rounded-lg"
           >
-            <BrandMark className="h-9 w-9 transition-transform duration-300 group-hover:scale-105" />
+            <span className="relative flex h-9 w-9 shrink-0 overflow-hidden rounded-full border border-[#e2b96f]/50 bg-[#0B0B0F] ring-2 ring-[#e2b96f]/15 transition-transform duration-300 group-hover:scale-105">
+              <Image
+                src={profile.avatarUrl}
+                alt={profile.shortName}
+                fill
+                sizes="36px"
+                className="object-cover object-top"
+              />
+            </span>
             <span className="font-display text-sm font-semibold tracking-tight text-white sm:hidden">
               Badhon<span className="text-[#e2b96f]">.dev</span>
             </span>
