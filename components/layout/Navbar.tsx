@@ -60,11 +60,12 @@ export function Navbar() {
           {/* Logo */}
           <a
             href="#hero"
+            aria-label={profile.shortName}
             onClick={(e) => {
               e.preventDefault();
               handleLinkClick("hero");
             }}
-            className="group flex items-center gap-2.5 focus-visible:rounded-lg"
+            className="group flex items-center focus-visible:rounded-full"
           >
             <span className="relative flex h-9 w-9 shrink-0 overflow-hidden rounded-full border border-[#e2b96f]/50 bg-[#0B0B0F] ring-2 ring-[#e2b96f]/15 transition-transform duration-300 group-hover:scale-105">
               <Image
@@ -74,12 +75,6 @@ export function Navbar() {
                 sizes="36px"
                 className="object-cover object-top"
               />
-            </span>
-            <span className="font-display text-sm font-semibold tracking-tight text-white sm:hidden">
-              Badhon<span className="text-[#e2b96f]">.dev</span>
-            </span>
-            <span className="hidden font-display text-sm font-semibold tracking-tight text-white sm:inline-block">
-              {profile.shortName}
             </span>
           </a>
 
