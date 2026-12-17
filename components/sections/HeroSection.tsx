@@ -62,10 +62,10 @@ export function HeroSection() {
   return (
     <section
       id="hero"
-      className="relative flex min-h-[100svh] items-center justify-center overflow-hidden pt-24 pb-24 sm:pt-28 sm:pb-20"
+      className="relative flex items-start justify-center overflow-hidden pt-20 pb-8 sm:pt-24 sm:pb-12 lg:min-h-[100svh] lg:items-center lg:pt-28 lg:pb-20"
     >
       <div className="relative z-10 mx-auto w-full max-w-6xl px-4 sm:px-6">
-        <div className="grid items-center gap-12 lg:grid-cols-12">
+        <div className="grid items-center gap-7 lg:grid-cols-12 lg:gap-12">
           {/* Left column */}
           <div className="lg:col-span-7">
             {/* Status badge */}
@@ -73,7 +73,7 @@ export function HeroSection() {
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.1 }}
-              className="mb-6 inline-flex max-w-full items-center gap-2.5 rounded-full border border-white/12 bg-white/[0.03] px-3.5 py-1.5 backdrop-blur-md sm:mb-7 sm:px-4"
+              className="mb-4 inline-flex max-w-full items-center gap-2.5 rounded-full border border-white/12 bg-white/[0.03] px-3.5 py-1.5 backdrop-blur-md sm:mb-7 sm:px-4"
             >
               <span className="relative flex h-2.5 w-2.5 shrink-0">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#e2b96f] opacity-70" />
@@ -98,7 +98,7 @@ export function HeroSection() {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, delay: 0.5 }}
-              className="mt-6 flex flex-wrap items-center gap-3 font-mono text-sm text-zinc-300 sm:text-base"
+              className="mt-4 flex flex-wrap items-center gap-2.5 font-mono text-sm text-zinc-300 sm:mt-6 sm:gap-3 sm:text-base"
             >
               <span className="inline-flex items-center gap-1.5 text-zinc-300">
                 <Sparkles className="h-4 w-4 text-[#e2b96f]" />
@@ -130,7 +130,7 @@ export function HeroSection() {
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.6 }}
-              className="mt-6 max-w-2xl text-base leading-relaxed text-zinc-400 sm:text-lg"
+              className="mt-4 max-w-2xl text-[15px] leading-relaxed text-zinc-400 sm:mt-6 sm:text-lg"
             >
               {profile.heroSubheadline}
             </motion.p>
@@ -140,7 +140,7 @@ export function HeroSection() {
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.72 }}
-              className="mt-8 flex flex-col items-stretch gap-3 sm:mt-9 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4"
+              className="mt-6 flex flex-col items-stretch gap-3 sm:mt-9 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4"
             >
               <MagneticButton
                 onClick={scrollToProjects}
@@ -186,11 +186,11 @@ export function HeroSection() {
                     delay: 0.8,
                   },
             }}
-            className="hidden lg:col-span-5 lg:block"
+            className="lg:col-span-5"
           >
-            <TiltCard className="glass-card relative overflow-hidden rounded-3xl border border-white/12 p-6 shadow-[0_24px_80px_rgba(0,0,0,0.85)]">
+            <TiltCard className="glass-card relative overflow-hidden rounded-2xl border border-white/12 p-4 shadow-[0_24px_80px_rgba(0,0,0,0.85)] sm:rounded-3xl sm:p-6">
               {/* Window chrome */}
-              <div className="flex items-center justify-between border-b border-white/[0.08] pb-4">
+              <div className="flex items-center justify-between border-b border-white/[0.08] pb-3 sm:pb-4">
                 <div className="flex items-center gap-2">
                   <span className="h-2.5 w-2.5 rounded-full bg-zinc-600" />
                   <span className="h-2.5 w-2.5 rounded-full bg-zinc-500" />
@@ -206,7 +206,7 @@ export function HeroSection() {
               </div>
 
               {/* Interactive Code Tabs */}
-              <div className="mt-5 rounded-2xl border border-white/[0.08] bg-[#050505] p-4 font-mono text-xs leading-relaxed">
+              <div className="mt-3.5 rounded-xl border border-white/[0.08] bg-[#050505] p-3 font-mono text-[11px] leading-relaxed sm:mt-5 sm:rounded-2xl sm:p-4 sm:text-xs">
                 <div className="mb-3 flex items-center justify-between border-b border-white/[0.06] pb-2.5">
                   <div className="flex items-center gap-1.5">
                     <button
@@ -324,8 +324,8 @@ export function HeroSection() {
               </div>
 
               {/* Quick metrics */}
-              <div className="mt-4 grid grid-cols-3 gap-2.5">
-                <div className="rounded-2xl border border-white/[0.08] bg-white/[0.02] p-3 text-center">
+              <div className="mt-3 grid grid-cols-3 gap-2 sm:mt-4 sm:gap-2.5">
+                <div className="rounded-xl border border-white/[0.08] bg-white/[0.02] p-2.5 text-center sm:rounded-2xl sm:p-3">
                   <p className="font-display text-lg font-bold text-white">
                     3+
                   </p>
@@ -355,7 +355,7 @@ export function HeroSection() {
               <button
                 type="button"
                 onClick={openCommandPalette}
-                className="mt-4 flex w-full items-center justify-between rounded-xl border border-white/10 bg-white/[0.03] px-3.5 py-2.5 text-left text-xs text-zinc-400 transition-colors hover:border-cyan-400/40 hover:text-white"
+                className="mt-4 hidden w-full items-center justify-between rounded-xl border border-white/10 bg-white/[0.03] px-3.5 py-2.5 text-left text-xs text-zinc-400 transition-colors hover:border-cyan-400/40 hover:text-white lg:flex"
               >
                 <span>Quick jump, copy email, or links...</span>
                 <kbd className="inline-flex items-center gap-1 rounded-md border border-white/15 bg-white/[0.06] px-2 py-0.5 font-mono text-[10px] text-zinc-300">
